@@ -3,7 +3,7 @@
 </template>
 
 <style lang="scss">
-@import 'scss/main.scss';
+@use 'scss/main';
 
 #app {
   font-family: 'Inter', Avenir, Helvetica, Arial, sans-serif;

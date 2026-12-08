@@ -1,5 +1,5 @@
-@import 'vuestic-sass/index';
-@import 'icon-fonts/index';
+@use 'vuestic-sass/index' as vuestic;
+@use 'icon-fonts/index' as icons;
 
 @tailwind base;
 @tailwind components;
