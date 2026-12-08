@@ -5,108 +5,74 @@
 </p>
 
 <p align="center">
-  Free and beautiful Admin Template utilizing Vue 3, Vite, Pinia, and Tailwind CSS. Designed for building efficient, responsive, and fast-loading admin interfaces.</br>
-  Developed by  <a href="https://epicmax.co">Epicmax</a>.</br>
-  Based on <a href="https://ui.vuestic.dev">Vuestic UI</a> library.
+  A minimal, responsive admin panel starter built with Vue 3, Vite, Pinia, and Vuestic UI.<br>
+  Originally developed by <a href="https://epicmax.co">Epicmax</a> and based on the
+  <a href="https://ui.vuestic.dev">Vuestic UI</a> library.
 </p>
 
-<p align="center">
-  <a href="https://admin-demo.vuestic.dev"> Live Demo </a> |
-  <a href="https://admin.vuestic.dev/"> About Vuestic Admin </a> |
-  <a href="https://ui.vuestic.dev/">Vuestic UI documentation</a>
-</p>
+## About
 
-> Vuestic Admin is built with [Vuestic UI](https://ui.vuestic.dev). See our
-> <a href="https://github.com/epicmaxco/vuestic-ui/issues">issues</a>,
-> <a href="https://ui.vuestic.dev/en/contribution/guide">contributing guide</a> and join discussions on our
-> <a href="https://discord.gg/jTKTjj2weV">Discord server</a> to help us improve Vuestic Admin & Vuestic UI experience.
+This repository keeps the core admin layout: a top navigation bar, a collapsible
+sidebar, and a placeholder Dashboard page. It is intended as a clean foundation
+for building application-specific admin features.
 
-<p align="center">
-  <a href="https://admin.vuestic.dev" target="_blank">
-    <img src="./public/vuestic-admin-image.png" align="center" width="888px"/>
-  </a>
-</p>
+The original Vuestic Admin project was created and maintained by Epicmax, with
+contributions from the open-source community. This starter retains the original
+project attribution and Vuestic UI foundation.
 
-### Quick start
+## Requirements
 
-Use following command to quickly scaffold new [Vuestic Admin](admin-demo.vuestic.ui) or empty Vite or Nuxt project with [Vuestic UI](ui.vuestic.dev).
+- Node.js 20.19+, 22.13+, or 24+
+- yarn
+
+## Getting started
 
 ```bash
-npm create vuestic@latest
+yarn install --immutable
+yarn run dev
 ```
 
-After [Vuestic Admin](admin.vuestic.ui) is installed, run `npm install` to install dependcies, then run `npm run dev` to start local development server.
+To run the checks and create a production build:
 
-### Documentation
+```bash
+yarn run build
+```
 
-Documentation, guides, examples and tutorials are available on [ui.vuestic.dev](https://ui.vuestic.dev)
+## Technology
 
-### Official Discord Server
+- Vue 3.5
+- Vite 6
+- TypeScript 6.0.3 
+- Pinia 4
+- Vue Router 4
+- Vue I18n 11
+- Vuestic UI 1.10
+- Tailwind CSS 3
 
-Ask questions at the official community [discord server](https://discord.gg/jTKTjj2weV)
+## Changelog
 
-### Features
+### 2026-12-08 — Minimal admin starter
 
-- **Vue 3, Vite, Pinia, and Tailwind CSS -** Fast and efficient development
-- **Dark Theme -** Modern and eye-catching
-- **Global Configuration -** Effortless customization
-- **Accessibility -** Inclusive and user-friendly
-- **i18n Integration -** Easy localization for global reach
-- **Educational Resource -** Ideal for learning and improving skills
-- **Responsive Design -** Adapts seamlessly to all devices
-- **Professional Support -** Reliable help from the experts
-- **Highly Customizable -** Tailor to your project’s style
+- Reduced the application to the shared admin layout and a placeholder Dashboard.
+- Removed demo routes and features, including authentication, users, preferences,
+  and settings, along with their pages, components, sample data, stores, and
+  translations.
+- Removed unused demo dependencies and Storybook configuration.
+- Updated Vue and its related libraries and build tooling.
+- Migrated Sass module imports from deprecated `@import` rules to `@use`.
+- Updated ESLint and TypeScript lint tooling, moved the ESLint configuration to
+  ESM flat config, and adjusted TypeScript module resolution for Vite.
+- Updated dependencies to address npm audit findings.
 
-### Contributing
+## Contributing
 
-Thanks for all your wonderful PRs, issues and ideas.
+The upstream Vuestic Admin project welcomes community contributions. See the
+original [contributor list](https://github.com/epicmaxco/vuestic-admin/graphs/contributors),
+[Vuestic UI contribution guide](https://ui.vuestic.dev/en/contribution/guide), and
+[Vuestic UI issue tracker](https://github.com/epicmaxco/vuestic-ui/issues).
 
-<a href="https://github.com/epicmaxco/vuestic-admin/graphs/contributors">
-<img src="https://opencollective.com/vuestic-admin/contributors.svg?width=890&button=false" />
-</a>
-<br>
+## License
 
-You’re always welcome to join: check out
-our <a href="https://ui.vuestic.dev/en/contribution/guide">
-contribution guides</a>
-, [open issues](https://github.com/epicmaxco/vuestic-ui/issues)
-and [Discord server](https://discord.gg/jTKTjj2weV)
-
-### Partners & Sponsors ❤️
-
-<img src="./.github/assets/sponsors.png" loading="lazy" alt="Epicmax, vuejobs, ag-grid, flatlogic, browserstack and jetbrains" width="400px">
-
-Become a partner: [hello@epicmax.co](mailto:hello@epicmax.co)
-
-### Can I hire you guys?
-
-[Epicmax](https://epicmax.co) is committed to Open Source from its beginning. Vuestic Admin was created and backed by Epicmax, and is supported through all the years.
-
-With 6+ years of dedicated work on both commercial and open-source projects, and more than 47 clients worldwide across various fields, Epicmax has deep expertise in frontend development, especially in Vue.js. We regularly conduct code audits for our projects and now excited to offer this service not only to our existing clients but to anyone looking to understand the state of their frontend code and ensure it's secure and up-to-date!
-
-You can request a consultation or order web development services by Epicmax via this [form](https://epicmax.co/contacts) 😎
-
-Say hi: <a href="mailto:hello@epicmax.co">hello@epicmax.co</a>. We will be happy to work with you!
-
-[Other work](https://epicmax.co) we’ve done 🤘
-
-[Meet the Team](https://ui.vuestic.dev/introduction/team)
-
-### Awards
-
-<a href="https://flatlogic.com/templates/vuestic-vue-free-admin" target="_blank">
-    <img src="https://i.imgur.com/ZeQPZ3Q.png" align="center" width="150px"/>
-</a>
-<p>
-  By <a href="https://flatlogic.com/templates/vuestic-vue-free-admin" target="_blank">@flatlogic</a> marketplace
-</p>
-
-### Follow us
-
-Stay up to date with the latest Vuestic news! Follow us
-on [Twitter](https://twitter.com/vuestic_ui)
-or [Linkedin](https://www.linkedin.com/company/18509340)
-
-### License
-
-[MIT](https://github.com/epicmaxco/vuestic-admin/blob/master/LICENSE) license.
+This project is distributed under the [MIT License](./LICENSE). The original
+Vuestic Admin project and Vuestic UI are credited to their respective authors
+and contributors.
