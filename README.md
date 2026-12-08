@@ -54,9 +54,7 @@ yarn run build
 ### 2026-12-08 — Minimal admin starter
 
 - Reduced the application to the shared admin layout and a placeholder Dashboard.
-- Removed demo routes and features, including authentication, users, preferences,
-  and settings, along with their pages, components, sample data, stores, and
-  translations.
+- Removed demo routes and features, including authentication, users, preferences and settings, along with their pages, components, sample data, stores, and translations.
 - Removed unused demo dependencies and Storybook configuration.
 - Updated Vue and its related libraries and build tooling.
 - Migrated Sass module imports from deprecated `@import` rules to `@use`.
