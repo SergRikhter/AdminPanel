@@ -5,13 +5,22 @@
   "scripts": {
     "dev": "vite --host",
     "build": "yarn run lint:check && yarn run typecheck && vite build",
-    "build:ci": "vite build",
+    "build:ci": "yarn run typecheck && vite build",
     "start:ci": "serve -s ./dist",
     "lint": "eslint \"./src/**/*.{ts,js,vue}\" --fix",
     "lint:check": "eslint \"./src/**/*.{ts,js,vue}\"",
-    "typecheck": "vue-tsc --noEmit",
+    "typecheck": "vue-tsc --noEmit --project tsconfig.json",
     "format": "prettier --write .",
     "preview": "vite preview"
+  },
+  "prettier": {
+    "tabWidth": 2,
+    "semi": false,
+    "singleQuote": true,
+    "quoteProps": "as-needed",
+    "trailingComma": "all",
+    "bracketSpacing": true,
+    "printWidth": 120
   },
   "dependencies": {
     "pinia": "^4.1.0",
