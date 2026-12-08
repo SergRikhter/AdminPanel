@@ -16,16 +16,12 @@
         </RouterLink>
       </div>
     </template>
-    <template #right>
-      <AppNavbarActions class="app-navbar__actions" :is-mobile="isMobile" />
-    </template>
   </VaNavbar>
 </template>
 
 <script setup lang="ts">
 import { storeToRefs } from 'pinia'
 import { useGlobalStore } from '../../stores/global-store'
-import AppNavbarActions from './components/AppNavbarActions.vue'
 import VuesticLogo from '../VuesticLogo.vue'
 
 defineProps({
