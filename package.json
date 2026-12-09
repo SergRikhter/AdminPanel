@@ -30,10 +30,6 @@
     "vue-i18n": "^11.4.26",
     "vue-router": "^4.6.5",
     "vuestic-ui": "^1.10.3"
-    "vue": "^3.5.47",
-    "vue-i18n": "^11.4.26",
-    "vue-router": "^4.6.5",
-    "vuestic-ui": "^1.10.3"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
