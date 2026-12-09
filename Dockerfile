@@ -1,12 +1,10 @@
-FROM node:20-alpine
+FROM node:24-alpine
 
-WORKDIR /usr/src/app/admin-public
-
-COPY package*.json ./
-RUN npm ci
+WORKDIR /app/admin-public
+COPY package.json yarn.lock .yarnrc.yml ./
+RUN corepack enable && yarn install --immutable
 
 COPY . ./
-
 EXPOSE 5173
 
-CMD ["npm", "run", "dev", "--", "--host", "0.0.0.0"]
+CMD ["yarn", "dev", "--host", "0.0.0.0"]

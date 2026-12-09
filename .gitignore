@@ -10,7 +10,20 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+.vscode
+.vite
 *.local
+coverage
+storybook-static
+*.tsbuildinfo
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Yarn generated state
+.yarn/install-state.gz
 
 # Editor directories and files
 .vscode/*

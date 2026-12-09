@@ -28,7 +28,7 @@
   </VaLayout>
 </template>
 
-<script setup>
+<script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref, computed } from 'vue'
 import { storeToRefs } from 'pinia'
 import { onBeforeRouteUpdate } from 'vue-router'
@@ -44,9 +44,6 @@ const GlobalStore = useGlobalStore()
 
 const breakpoints = useBreakpoint()
 
-const sidebarWidth = ref('16rem')
-const sidebarMinimizedWidth = ref(undefined)
-
 const isMobile = ref(false)
 const isTablet = ref(false)
 const { isSidebarMinimized } = storeToRefs(GlobalStore)
@@ -55,8 +52,6 @@ const onResize = () => {
   isSidebarMinimized.value = breakpoints.mdDown
   isMobile.value = breakpoints.smDown
   isTablet.value = breakpoints.mdDown
-  sidebarMinimizedWidth.value = isMobile.value ? '0' : '4.5rem'
-  sidebarWidth.value = isTablet.value ? '100%' : '16rem'
 }
 
 onMounted(() => {
